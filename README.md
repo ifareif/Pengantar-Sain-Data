@@ -44,7 +44,7 @@ Analisis dan visualisasi transaksi POS tahun 2025 menggunakan grafik garis, graf
 [ Buka folder Tugas 7 ](./Tugas%207/)
 
 ### Tugas 8 — Missing Value, Encoding, dan Scaling
-Preprocessing data transaksi POS, meliputi pemeriksaan dan penanganan missing value, pembersihan data, encoding kategori, serta scaling fitur numerik menggunakan StandardScaler.
+Preprocessing data transaksi POS, meliputi pemeriksaan dan penanganan missing value, pembersihan data, encoding kategori, serta scaling.
 
 [ Buka folder Tugas 8 ](./Tugas%208/)
 
