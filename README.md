@@ -1,6 +1,6 @@
 # Pengantar Sains Data
 
-Repository ini berisi kumpulan tugas mata kuliah **Pengantar Sains Data**. Pengerjaan menggunakan Python, Pandas, Matplotlib, dan Jupyter Notebook dengan dataset transaksi Point of Sale (POS) periode 2024–2025.
+Repository ini berisi kumpulan tugas mata kuliah **Pengantar Sains Data**. Pengerjaan menggunakan Python, Pandas, Matplotlib, Scikit-learn, dan Jupyter Notebook dengan dataset transaksi Point of Sale (POS) periode 2024–2025.
 
 ## Struktur Repository
 
@@ -17,6 +17,9 @@ Pengantar-Sain-Data/
 ├── Tugas 7/
 │   ├── Tugas7_visualisasi_matplotlib_pos.ipynb
 │   ├── Hasil Ringkasan Penjualan POS Tahun 2025.png
+│   └── README.md
+├── Tugas 8/
+│   ├── Tugas_MissingValue_Encoding_Scaling_Pos.ipynb
 │   └── README.md
 ├── paket_a_transaksi_pos_2024_2025.csv
 ├── requirements.txt
@@ -40,9 +43,14 @@ Analisis dan visualisasi transaksi POS tahun 2025 menggunakan grafik garis, graf
 
 [ Buka folder Tugas 7 ](./Tugas%207/)
 
+### Tugas 8 — Missing Value, Encoding, dan Scaling
+Preprocessing data transaksi POS, meliputi pemeriksaan dan penanganan missing value, pembersihan data, encoding kategori, serta scaling fitur numerik menggunakan StandardScaler.
+
+[ Buka folder Tugas 8 ](./Tugas%208/)
+
 ## Dataset
 
-Dataset utama yang digunakan oleh notebook adalah `paket_a_transaksi_pos_2024_2025.csv`. Simpan file ini di direktori utama repository agar path relatif pada notebook dapat menemukannya.
+Dataset utama yang digunakan oleh notebook adalah `paket_a_transaksi_pos_2024_2025.csv`. Simpan file ini di direktori utama repository agar notebook dapat menemukannya melalui path relatif.
 
 ## Instalasi dan Menjalankan
 
